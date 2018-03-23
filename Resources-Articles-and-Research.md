@@ -10,4 +10,6 @@
 
 [__Revealed: 50 million Facebook profiles harvested for Cambridge Analytica in major data breach__](https://amp.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election?__twitter_impression=true)  
 
-[__Compendium of notation and concepts in algorithmic fairness__](https://speak-statistics-to-power.github.io/fairness/)
+[__Compendium of notation and concepts in algorithmic fairness__](https://speak-statistics-to-power.github.io/fairness/)  
+
+[__Why it's so important to talk about data ethics__](https://www.techatbloomberg.com/blog/time-data-ethics-conversations-dinner-table/)
